@@ -1,0 +1,31 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build HardwareSaleInventory (g++)",
+            "type": "shell",
+            "command": "g++ -std=c++17 -O2 -o HardwareSaleInventory HardwareSaleInventory.cpp",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Run HardwareSaleInventory",
+            "type": "shell",
+            "command": "./HardwareSaleInventory",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "panel": "shared"
+            }
+        }
+    ]
+}

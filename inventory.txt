@@ -1,0 +1,7 @@
+Motherboard 50 299
+Mouse 100 50
+Keyboard 60 99
+Monitor 50 200
+Camera 60 50
+HDD 150 380
+ako 100 10
