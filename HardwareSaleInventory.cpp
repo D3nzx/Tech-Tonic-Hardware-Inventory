@@ -1946,7 +1946,7 @@ bool displayCurrentInventory(bool filterZeroQuantity) {
 
     return itemsToDisplay;
 }
-    //dre dapita ma adjust nato ang position para sa mga items.
+    //dre dapita ma adjust nato ang position sa items.
     void displaySalesRecord(const SalesRecord& record) {
         cout << right << setw(6) << record.cashierNumber;
         cout << right << setw(12) << record.getDay();
